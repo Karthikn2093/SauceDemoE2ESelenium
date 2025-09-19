@@ -1,0 +1,7 @@
+pages\BasePage.class
+pages\InventoryPage.class
+pages\CheckoutCompletePage.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\CheckoutOverviewPage.class
+pages\CheckoutInformationPage.class

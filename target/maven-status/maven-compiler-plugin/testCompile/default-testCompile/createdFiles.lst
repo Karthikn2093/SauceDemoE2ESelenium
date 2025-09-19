@@ -1,0 +1,7 @@
+testData\DataProviders.class
+testData\TestData.class
+testData\TestData$UserInfo.class
+tests\E2ETest.class
+tests\BaseTest.class
+vanillaScripts\E2E.class
+vanillaScripts\InvalidCredentials.class
